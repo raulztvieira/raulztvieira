@@ -1,8 +1,6 @@
 # Olá, eu sou o Raul 👋
 
-Sou formado em TI e trabalho com atendimento e suporte em telemedicina. Essa experiência me mostra todos os dias onde processos travam, onde pessoas esperam demais e onde uma solução digital simples pode economizar tempo.
-
-Hoje estou desenvolvendo meu portfólio criando **plataformas, sites e softwares orientados a solução** — começando pelo problema real, pesquisando quem sente a dor e quem pagaria para resolvê-la, antes de escolher a tecnologia.
+Sou formado em TI e trabalho com suporte e atendimento ao cliente em telemedicina. Sou curioso, gosto de entender como as coisas funcionam e de encontrar jeitos mais simples de resolver problemas. Estou aprofundando meus conhecimentos em desenvolvimento de software e inteligência artificial, construindo projetos próprios e testando ferramentas novas.
 
 ## O que estou construindo
 
@@ -22,7 +20,7 @@ JavaScript · TypeScript · React · Vite · HTML · CSS · Git · GitHub · VS 
 
 ## Meu foco atual
 
-Entender necessidades mal atendidas, validar demanda e concorrência e construir provas demonstráveis — sem prender meu trabalho a um único nicho. A plataforma de atendimento é meu primeiro laboratório, não meu limite.
+Meu foco é criar plataformas, sites e softwares que resolvam problemas de verdade. Antes de escolher uma direção, pesquiso o que as pessoas precisam, se já existe solução boa e se há demanda. Não quero me prender a um único nicho.
 
 ## Contato
 
