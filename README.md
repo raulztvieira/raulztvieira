@@ -20,7 +20,7 @@ JavaScript · TypeScript · React · Vite · HTML · CSS · Git · GitHub · VS 
 
 ## Meu foco atual
 
-Meu foco é criar plataformas, sites e softwares que resolvam problemas de verdade. Antes de escolher uma direção, pesquiso o que as pessoas precisam, se já existe solução boa e se há demanda. Não quero me prender a um único nicho.
+Meu foco é criar plataformas, sites e softwares que resolvam problemas de verdade. Antes de escolher uma direção, busco saber o que as pessoas precisam, se já existe solução boa e se há demanda, sem me prender a um único nicho.
 
 ## Contato
 
